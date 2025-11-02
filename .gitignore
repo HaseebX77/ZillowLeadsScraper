@@ -1,0 +1,24 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore Scrapy cache and logs
+.scrapy/
+*.log
+
+# Ignore system files
+Thumbs.db
+.DS_Store
+
+# Keep output files (CSV + SQLite)
+!zillow_agents.csv
+!zillow_agents.db
